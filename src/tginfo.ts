@@ -8,8 +8,9 @@ export const parseTelegramPosts = (html: string, count: number): Post[] => {
   const $ = cheerio.load(html);
 
   // The newest messages are last on the page; walk them newest first and keep the ones with text,
-  // so a photo-only post is not linked under a generic title
-  return $("div.tgme_widget_message").toArray().reverse().flatMap(message => {
+  // so a photo-only post is not linked under a generic title. Service messages ("Channel photo updated")
+  // have the same markup and a text of their own, but they are not posts
+  return $("div.tgme_widget_message").not(".service_message").toArray().reverse().flatMap(message => {
     // A reply also carries a text div for the quoted message, which is not the post's own text
     const text = $(message).find("div.tgme_widget_message_text").not(".tgme_widget_message_reply div").last();
     text.find("br").replaceWith("\n");
