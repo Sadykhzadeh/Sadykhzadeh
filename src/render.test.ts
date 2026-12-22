@@ -129,3 +129,11 @@ test('hasText is false for Hangul fillers on their own', () => {
   expect(hasText('ᅠᅠ')).toBe(false);
   expect(hasText('ᅠ x')).toBe(true);
 });
+
+test('hasText is false for the rest of the characters that Unicode marks as ignorable', () => {
+  expect(hasText('\u061c')).toBe(false);
+  expect(hasText('\u034f\u180e')).toBe(false);
+  expect(hasText('\ufe0e\ufe00')).toBe(false);
+  expect(hasText('\u{e0100}\u{e0020}')).toBe(false);
+  expect(hasText('\u061c \u0645')).toBe(true);
+});
