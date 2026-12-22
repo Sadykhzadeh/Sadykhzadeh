@@ -67,6 +67,14 @@ test('a message without a post id is skipped, since its link would point nowhere
   ]);
 });
 
+test('a service message, such as a changed channel photo, is not a post', () => {
+  const service = `<div class="tgme_widget_message text_not_supported_wrap service_message js-widget_message" data-post="chan/9">`
+    + `<div class="tgme_widget_message_bubble"><div class="tgme_widget_message_text js-message_text" dir="auto">Channel photo updated</div></div></div>`;
+  expect(parseTelegramPosts(message(5, 'text post') + service, 2)).toEqual([
+    { title: 'text post', url: 'https://t.me/chan/5' },
+  ]);
+});
+
 test('count limits the posts and zero returns none', () => {
   const html = [1, 2].map(id => message(id, `post ${id}`)).join('');
   expect(parseTelegramPosts(html, 0)).toEqual([]);
