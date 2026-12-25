@@ -22,11 +22,11 @@ prefer to code a lot [![wakatime](https://wakatime.com/badge/user/f80ae27a-c328-
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown     19 hrs 35 mins  █████████████▓░░░░░░░░░░░   55.32 %
-TypeScript   6 hrs 44 mins   ████▓░░░░░░░░░░░░░░░░░░░░   19.03 %
-Other        2 hrs 16 mins   █▓░░░░░░░░░░░░░░░░░░░░░░░   06.43 %
-Python       1 hr 50 mins    █▒░░░░░░░░░░░░░░░░░░░░░░░   05.21 %
-JavaScript   1 hr 10 mins    █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 %
+Markdown     17 hrs 38 mins  ████████▒░░░░░░░░░░░░░░░░   32.81 %
+TypeScript   13 hrs 55 mins  ██████▒░░░░░░░░░░░░░░░░░░   25.92 %
+Other        12 hrs 30 mins  █████▓░░░░░░░░░░░░░░░░░░░   23.26 %
+YAML         2 hrs 41 mins   █▒░░░░░░░░░░░░░░░░░░░░░░░   05.01 %
+Text         2 hrs 21 mins   █░░░░░░░░░░░░░░░░░░░░░░░░   04.40 %
 ```
 
 <!--END_SECTION:waka-->
