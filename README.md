@@ -35,7 +35,7 @@ occasionally writing something on my [blog](https://azer.one/posts), like [😨 
 
 Oh, and I am also part of awesome community [@tginfo](https://t.me/tginfo) / [@tginfoen](https://t.me/tginfoen) where we write about [Telegram Continues Showing Ads in the News Feed to Premium Subscribers](https://t.me/tginfoen/2221) or [New Way to Contact Telegram Administration](https://t.me/tginfoen/2220). (in Russian too! [С 1 января 2027 года в РФ заработает запрет на рекламу в Telegram](https://t.me/tginfo/4468) and [Telegram продолжает показывать рекламу в новостной ленте подписчикам Premium](https://t.me/tginfo/4466))
 
-<sub>this readme auto-updates every 6 hours · last: 2026-12-25 22:21:41 (UTC time)</sub>
+<sub>this readme auto-updates every 6 hours · last: 2026-12-26 04:03:18 (UTC time)</sub>
 
 [![profile views](https://komarev.com/ghpvc/?username=sadykhzadeh&label=views&color=2081c1&style=flat-square)](https://github.com/Sadykhzadeh) 
 
